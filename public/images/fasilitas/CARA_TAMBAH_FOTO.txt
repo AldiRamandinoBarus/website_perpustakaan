@@ -1,0 +1,19 @@
+CARA MENAMBAHKAN FOTO FASILITAS LOKAL
+======================================
+
+Cukup simpan file foto fasilitas perpustakaan Anda (.jpg, .jpeg, .png, atau .webp)
+ke dalam folder ini:
+  c:\xampp\htdocs\website_perpustakaan\public\images\fasilitas\
+
+1. Untuk mengganti 4 kartu fasilitas utama secara otomatis, beri nama file:
+   - fasilitas-1.jpg  (Ruang Baca Utama Ber-AC)
+   - fasilitas-2.jpg  (Ruang Diskusi & Co-Working)
+   - fasilitas-3.jpg  (Pojok Digital & Katalog Mandiri)
+   - fasilitas-4.jpg  (Area Rak Koleksi Terstruktur)
+   (Ekstensi .png / .webp / .jpeg juga didukung)
+
+2. Untuk menambah foto fasilitas baru lainnya:
+   Cukup taruh file gambar dengan nama bebas di folder ini, misalnya:
+   - kafe-literasi.jpg
+   - taman-baca.png
+   Halaman Home akan otomatis mendeteksi dan menampilkannya di Galeri Fasilitas!
